@@ -59,7 +59,7 @@ NOTE: Following samples are using 'Patrick Hand', 'Anzu' (as Japanese font).
 
 ## Supported Redmine versions
 
-6.0 or later
+7.0 or later
 
 ## Installation
 
@@ -69,12 +69,20 @@ NOTE: Following samples are using 'Patrick Hand', 'Anzu' (as Japanese font).
 - Open Redmine page, and go to Administration > Settings > Display
 - Enable the redmine_theme_kodomo_midori from Theme, and save settings
 
-### For Redmine 6.0
+### For Redmine 6.1
 
-Use the redmine6.0 tag for compatibility with Redmine 6.0.
+Use the v2.0.1 tag for compatibility with Redmine 6.1.
 
 ```
-git clone -b redmine6.0 https://github.com/redmica/redmine_theme_kodomo_midori.git themes/redmine_theme_kodomo_midori
+git clone -b v2.0.1 https://github.com/redmica/redmine_theme_kodomo_midori.git themes/redmine_theme_kodomo_midori
+```
+
+### For Redmine 6.0
+
+Use the v1.0.4 tag for compatibility with Redmine 6.0.
+
+```
+git clone -b v1.0.4 https://github.com/redmica/redmine_theme_kodomo_midori.git themes/redmine_theme_kodomo_midori
 ```
 
 ## Evaluate with docker image on DockerHub
