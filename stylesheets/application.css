@@ -1667,18 +1667,9 @@ div.flash.error:before,
 
 /*------ Flash style setting --------*/
 
-/*------ JQuery UI ------------------*/
+/*------ Modal ------------------*/
 
-.ui-widget {
-  font-family: var(--font-family);
-}
-
-.ui-widget select {
-  font-family: var(--font-family);
-  font-size: 0.8em;
-}
-
-.ui-widget-header {
+dialog.modal .modal-header {
   background: #96d4a4;
   color: #fff;
   font-weight: bold;
